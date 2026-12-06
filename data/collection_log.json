@@ -1,0 +1,31 @@
+{
+  "collected_at": "2026-10-15T12:01:36",
+  "bike": {
+    "source": "서울 열린데이터광장 OA-15248 서울시 공공자전거 따릉이 이용정보(월별)",
+    "url": "https://data.seoul.go.kr/dataList/OA-15248/F/1/datasetView.do",
+    "files": [
+      "서울특별시_공공자전거_이용정보_월별__25_7-12.csv",
+      "서울특별시_공공자전거_이용정보_월별__26_1-6.csv"
+    ],
+    "license": "공공누리 1유형 (출처표시)",
+    "raw_rows": 1285791,
+    "clean_rows": 1285791,
+    "total_rentals": 37626618,
+    "stations": 2821,
+    "full_year_stations": 2689
+  },
+  "weather": {
+    "source": "Open-Meteo Historical Weather API",
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "params": {
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "start_date": "2025-07-01",
+      "end_date": "2026-06-30",
+      "daily": "temperature_2m_mean,temperature_2m_max,temperature_2m_min,precipitation_sum",
+      "timezone": "Asia/Seoul"
+    },
+    "license": "비상업적 이용 무료 (https://open-meteo.com/en/licence)"
+  },
+  "period": "2025-07 ~ 2026-06"
+}

@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy
+requests
+holidays
+matplotlib
+koreanize-matplotlib
+scikit-learn
+jupyter

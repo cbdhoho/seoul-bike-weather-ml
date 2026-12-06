@@ -1,0 +1,6 @@
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+data/processed/bike_monthly_clean.csv.gz
